@@ -53,14 +53,14 @@ Nothing is captured until you press the hotkey. The screenshot and your question
 No SDK needed; the C# compiler that ships with Windows is enough:
 
 ```powershell
-git clone https://github.com/nihat3371/glint
+git clone https://github.com/aedeann/glint
 cd glint
 .\build.ps1
 ```
 
 ## Family
 
-Small, fast, calm Windows tools: [Mote](https://github.com/nihat3371/mote) (Markdown reader) · Glint · [Prism](https://github.com/nihat3371/prism) (batch image converter) · [Snip](https://github.com/nihat3371/snip) (screenshot to clipboard).
+Small, fast, calm Windows tools: [Mote](https://github.com/aedeann/mote) (Markdown reader) · Glint · [Prism](https://github.com/aedeann/prism) (batch image converter) · [Snip](https://github.com/aedeann/snip) (screenshot to clipboard).
 
 ## License
 
